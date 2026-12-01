@@ -1,2 +1,0 @@
-class YarnWeight < ApplicationRecord
-end

@@ -31,4 +31,3 @@ weight_names.each do |weight|
         category: weight_categories[weight[:number]][:category]
     )
 end
-

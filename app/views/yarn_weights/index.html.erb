@@ -1,0 +1,16 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Yarn weights" %>
+
+<h1>Yarn weights</h1>
+
+<div id="yarn_weights">
+  <% @yarn_weights.each do |yarn_weight| %>
+    <%= render yarn_weight %>
+    <p>
+      <%= link_to "Show this yarn weight", yarn_weight %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "New yarn weight", new_yarn_weight_path %>

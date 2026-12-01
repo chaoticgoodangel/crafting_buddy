@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @yarn_weight %>
+
+<div>
+  <%= link_to "Edit this yarn weight", edit_yarn_weight_path(@yarn_weight) %> |
+  <%= link_to "Back to yarn weights", yarn_weights_path %>
+
+  <%= button_to "Destroy this yarn weight", @yarn_weight, method: :delete %>
+</div>

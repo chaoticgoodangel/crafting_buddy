@@ -17,7 +17,7 @@ class YarnWeightsControllerTest < ActionDispatch::IntegrationTest
 
   test "should create yarn_weight" do
     assert_difference("YarnWeight.count") do
-      post yarn_weights_url, params: { yarn_weight: { category: @yarn_weight.category, number: @yarn_weight.number } }
+      post yarn_weights_url, params: { yarn_weight: { category: @yarn_weight.category, number: 999 } }
     end
 
     assert_redirected_to yarn_weight_url(YarnWeight.last)

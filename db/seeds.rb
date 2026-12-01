@@ -10,7 +10,7 @@ weight_names = [
     { number: 4, name: "Aran" },
     { number: 5, name: "Bulky" },
     { number: 6, name: "Super Bulky" },
-    { number: 7, name: "Jumbo" },
+    { number: 7, name: "Jumbo" }
 ]
 
 weight_categories = [

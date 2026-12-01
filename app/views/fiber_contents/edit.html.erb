@@ -1,0 +1,12 @@
+<% content_for :title, "Editing fiber content" %>
+
+<h1>Editing fiber content</h1>
+
+<%= render "form", fiber_content: @fiber_content %>
+
+<br>
+
+<div>
+  <%= link_to "Show this fiber content", @fiber_content %> |
+  <%= link_to "Back to fiber contents", fiber_contents_path %>
+</div>

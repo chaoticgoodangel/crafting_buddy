@@ -1,0 +1,16 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Fiber contents" %>
+
+<h1>Fiber contents</h1>
+
+<div id="fiber_contents">
+  <% @fiber_contents.each do |fiber_content| %>
+    <%= render fiber_content %>
+    <p>
+      <%= link_to "Show this fiber content", fiber_content %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "New fiber content", new_fiber_content_path %>

@@ -1,0 +1,2 @@
+class FiberContent < ApplicationRecord
+end

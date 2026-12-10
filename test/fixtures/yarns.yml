@@ -1,0 +1,21 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  name: MyString
+  weight: one
+  fiber: one
+  color_type: MyString
+  color_family: MyString
+  grams_per_meter: 1.5
+  length: 1.5
+  dye_lot: 1
+
+two:
+  name: MyString
+  weight: two
+  fiber: two
+  color_type: MyString
+  color_family: MyString
+  grams_per_meter: 1.5
+  length: 1.5
+  dye_lot: 1

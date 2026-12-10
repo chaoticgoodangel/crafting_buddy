@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @fiber_content %>
+
+<div>
+  <%= link_to "Edit this fiber content", edit_fiber_content_path(@fiber_content) %> |
+  <%= link_to "Back to fiber contents", fiber_contents_path %>
+
+  <%= button_to "Destroy this fiber content", @fiber_content, method: :delete %>
+</div>

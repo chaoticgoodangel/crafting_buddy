@@ -10,7 +10,15 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_12_01_192048) do
+ActiveRecord::Schema[8.1].define(version: 2026_12_01_195902) do
+  create_table "fiber_contents", force: :cascade do |t|
+    t.string "name"
+    t.boolean "natural"
+    t.boolean "washable"
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+  end
+
   create_table "yarn_weights", force: :cascade do |t|
     t.string "name"
     t.integer "number"
@@ -18,4 +26,22 @@ ActiveRecord::Schema[8.1].define(version: 2026_12_01_192048) do
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
   end
+
+  create_table "yarns", force: :cascade do |t|
+    t.string "name"
+    t.integer "weight_id", null: false
+    t.integer "fiber_id", null: false
+    t.string "color_type"
+    t.string "color_family"
+    t.float "grams_per_meter"
+    t.float "length"
+    t.integer "dye_lot"
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["fiber_id"], name: "index_yarns_on_fiber_id"
+    t.index ["weight_id"], name: "index_yarns_on_weight_id"
+  end
+
+  add_foreign_key "yarns", "fibers"
+  add_foreign_key "yarns", "weights"
 end

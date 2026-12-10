@@ -1,0 +1,57 @@
+<%= form_with(model: yarn) do |form| %>
+  <% if yarn.errors.any? %>
+    <div style="color: red">
+      <h2><%= pluralize(yarn.errors.count, "error") %> prohibited this yarn from being saved:</h2>
+
+      <ul>
+        <% yarn.errors.each do |error| %>
+          <li><%= error.full_message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <div>
+    <%= form.label :name, style: "display: block" %>
+    <%= form.text_field :name %>
+  </div>
+
+  <div>
+    <%= form.label :yarn_weight_id, style: "display: block" %>
+    <%= form.text_field :yarn_weight_id %>
+  </div>
+
+  <div>
+    <%= form.label :fiber_content_id, style: "display: block" %>
+    <%= form.text_field :fiber_content_id %>
+  </div>
+
+  <div>
+    <%= form.label :color_type, style: "display: block" %>
+    <%= form.text_field :color_type %>
+  </div>
+
+  <div>
+    <%= form.label :color_family, style: "display: block" %>
+    <%= form.text_field :color_family %>
+  </div>
+
+  <div>
+    <%= form.label :grams_per_meter, style: "display: block" %>
+    <%= form.text_field :grams_per_meter %>
+  </div>
+
+  <div>
+    <%= form.label :length, style: "display: block" %>
+    <%= form.text_field :length %>
+  </div>
+
+  <div>
+    <%= form.label :dye_lot, style: "display: block" %>
+    <%= form.number_field :dye_lot %>
+  </div>
+
+  <div>
+    <%= form.submit %>
+  </div>
+<% end %>

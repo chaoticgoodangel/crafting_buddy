@@ -34,4 +34,7 @@
 /config/*.key
 
 # Mac file storage metadata
-/.DS_Store
+.DS_Store
+._.DS_Store
+**/.DS_Store
+**/._.DS_Store

@@ -1,0 +1,2 @@
+module FiberContentsHelper
+end

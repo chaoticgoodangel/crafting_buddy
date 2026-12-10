@@ -49,12 +49,17 @@ class FiberContentsController < ApplicationController
 
   # DELETE /fiber_contents/1 or /fiber_contents/1.json
   def destroy
-    @fiber_content.destroy!
-
     respond_to do |format|
-      format.html { redirect_to fiber_contents_path, notice: "Fiber content was successfully destroyed.", status: :see_other }
-      format.json { head :no_content }
+      format.html { render :error, status: :forbidden }
+      format.json { head :no_content, status: :forbidden }
     end
+
+    # @fiber_content.destroy!
+
+    # respond_to do |format|
+    #   format.html { redirect_to fiber_contents_path, notice: "Fiber content was successfully destroyed.", status: :see_other }
+      # format.json { head :no_content }
+    # end
   end
 
   private

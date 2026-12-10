@@ -29,8 +29,8 @@ ActiveRecord::Schema[8.1].define(version: 2026_12_01_195902) do
 
   create_table "yarns", force: :cascade do |t|
     t.string "name"
-    t.integer "weight_id", null: false
-    t.integer "fiber_id", null: false
+    t.integer "yarn_weight_id", null: false
+    t.integer "fiber_content_id", null: false
     t.string "color_type"
     t.string "color_family"
     t.float "grams_per_meter"
@@ -38,10 +38,10 @@ ActiveRecord::Schema[8.1].define(version: 2026_12_01_195902) do
     t.integer "dye_lot"
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
-    t.index ["fiber_id"], name: "index_yarns_on_fiber_id"
-    t.index ["weight_id"], name: "index_yarns_on_weight_id"
+    t.index ["fiber_content_id"], name: "index_yarns_on_fiber_content_id"
+    t.index ["yarn_weight_id"], name: "index_yarns_on_yarn_weight_id"
   end
 
-  add_foreign_key "yarns", "fibers"
-  add_foreign_key "yarns", "weights"
+  add_foreign_key "yarns", "fiber_contents"
+  add_foreign_key "yarns", "yarn_weights"
 end

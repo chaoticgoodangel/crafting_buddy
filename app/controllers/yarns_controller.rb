@@ -65,6 +65,6 @@ class YarnsController < ApplicationController
 
     # Only allow a list of trusted parameters through.
     def yarn_params
-      params.expect(yarn: [ :name, :weight_id, :fiber_id, :color_type, :color_family, :grams_per_meter, :length, :dye_lot ])
+      params.expect(yarn: [ :name, :yarn_weight_id, :fiber_content_id, :color_type, :color_family, :grams_per_meter, :length, :dye_lot ])
     end
 end

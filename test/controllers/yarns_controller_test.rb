@@ -2,6 +2,17 @@ require "test_helper"
 
 class YarnsControllerTest < ActionDispatch::IntegrationTest
   setup do
+    # y = yarns(:two)
+    # @deleteable = Yarn.new({
+    #   color_family: y.color_family,
+    #   color_type: y.color_type,
+    #   dye_lot: y.dye_lot,
+    #   fiber_content_id: y.fiber_content_id,
+    #   grams_per_meter: y.grams_per_meter,
+    #   length: y.length,
+    #   name: y.name,
+    #   yarn_weight_id: y.yarn_weight_id
+    # })
     @yarn = yarns(:one)
   end
 
@@ -17,7 +28,7 @@ class YarnsControllerTest < ActionDispatch::IntegrationTest
 
   test "should create yarn" do
     assert_difference("Yarn.count") do
-      post yarns_url, params: { yarn: { color_family: @yarn.color_family, color_type: @yarn.color_type, dye_lot: @yarn.dye_lot, fiber_id: @yarn.fiber_id, grams_per_meter: @yarn.grams_per_meter, length: @yarn.length, name: @yarn.name, weight_id: @yarn.weight_id } }
+      post yarns_url, params: { yarn: { color_family: @yarn.color_family, color_type: @yarn.color_type, dye_lot: @yarn.dye_lot, fiber_content_id: @yarn.fiber_content_id, grams_per_meter: @yarn.grams_per_meter, length: @yarn.length, name: @yarn.name, yarn_weight_id: @yarn.yarn_weight_id } }
     end
 
     assert_redirected_to yarn_url(Yarn.last)
@@ -34,7 +45,7 @@ class YarnsControllerTest < ActionDispatch::IntegrationTest
   end
 
   test "should update yarn" do
-    patch yarn_url(@yarn), params: { yarn: { color_family: @yarn.color_family, color_type: @yarn.color_type, dye_lot: @yarn.dye_lot, fiber_id: @yarn.fiber_id, grams_per_meter: @yarn.grams_per_meter, length: @yarn.length, name: @yarn.name, weight_id: @yarn.weight_id } }
+    patch yarn_url(@yarn), params: { yarn: { color_family: @yarn.color_family, color_type: @yarn.color_type, dye_lot: @yarn.dye_lot, fiber_content_id: @yarn.fiber_content_id, grams_per_meter: @yarn.grams_per_meter, length: @yarn.length, name: @yarn.name, yarn_weight_id: @yarn.yarn_weight_id } }
     assert_redirected_to yarn_url(@yarn)
   end
 

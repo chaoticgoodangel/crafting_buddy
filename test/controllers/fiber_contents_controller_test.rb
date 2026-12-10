@@ -37,12 +37,4 @@ class FiberContentsControllerTest < ActionDispatch::IntegrationTest
     patch fiber_content_url(@fiber_content), params: { fiber_content: { name: @fiber_content.name, natural: @fiber_content.natural, washable: @fiber_content.washable } }
     assert_redirected_to fiber_content_url(@fiber_content)
   end
-
-  test "should destroy fiber_content" do
-    assert_difference("FiberContent.count", -1) do
-      delete fiber_content_url(@fiber_content)
-    end
-
-    assert_redirected_to fiber_contents_url
-  end
 end

@@ -2,8 +2,8 @@
 
 one:
   name: MyString
-  weight: one
-  fiber: one
+  yarn_weight_id: 1
+  fiber_content_id: 1
   color_type: MyString
   color_family: MyString
   grams_per_meter: 1.5
@@ -12,8 +12,8 @@ one:
 
 two:
   name: MyString
-  weight: two
-  fiber: two
+  yarn_weight_id: 2
+  fiber_content_id: 2
   color_type: MyString
   color_family: MyString
   grams_per_meter: 1.5
